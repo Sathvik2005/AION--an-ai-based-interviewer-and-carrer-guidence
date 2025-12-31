@@ -1,0 +1,48 @@
+{
+  "skillGraph": {
+    "role": "Backend Developer",
+    "nodes": [
+      { "id": "internet-basics", "label": "Internet Basics", "category": "core" },
+      { "id": "basic-frontend", "label": "Basic Frontend", "category": "supporting" }
+    ]
+  },
+  "gapAnalysisResult": {
+    "knownSkills": ["Internet Basics", "Programming Language"],
+    "missingSkills": [
+      {
+        "skillId": "relational-databases",
+        "skillLabel": "Relational Databases",
+        "category": "core",
+        "reason": "Critical skill missing from resume.",
+        "priority": "high"
+      },
+      {
+        "skillId": "apis",
+        "skillLabel": "APIs",
+        "category": "core",
+        "reason": "Critical skill missing from resume.",
+        "priority": "high"
+      }
+    ]
+  },
+  "personalizedRoadmap": {
+    "role": "Backend Developer",
+    "currentLevel": "Beginner",
+    "milestones": [
+      {
+        "week": 1,
+        "title": "Phase 1: Relational Databases & More",
+        "skills": [
+          { "id": "relational-databases", "label": "Relational Databases" },
+          { "id": "apis", "label": "APIs" },
+          { "id": "web-security", "label": "Web Security" }
+        ],
+        "goals": [
+          "Master concepts of Relational Databases",
+          "Master concepts of APIs",
+          "Master concepts of Web Security"
+        ]
+      }
+    ]
+  }
+}

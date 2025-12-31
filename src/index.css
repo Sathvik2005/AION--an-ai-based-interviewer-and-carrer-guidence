@@ -1,0 +1,125 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Light Mode: Off-white / very light gray background, Graphite text */
+    --background: 210 20% 98%;
+    --foreground: 220 15% 10%;
+    
+    --card: 0 0% 100%;
+    --card-foreground: 220 15% 10%;
+    
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 15% 10%;
+    
+    /* Muted Blue Accent - Professional, not neon */
+    --primary: 215 60% 40%;
+    --primary-foreground: 0 0% 100%;
+    
+    --secondary: 210 20% 96%;
+    --secondary-foreground: 220 15% 10%;
+    
+    --muted: 210 20% 96%;
+    --muted-foreground: 215 10% 45%;
+    
+    --accent: 215 60% 40%;
+    --accent-foreground: 0 0% 100%;
+    
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    
+    --border: 220 10% 90%;
+    --input: 220 10% 90%;
+    --ring: 215 60% 40%;
+    
+    --radius: 0.5rem; /* Slightly sharper corners for professional look */
+    
+    --chart-1: 215 60% 40%;
+    --chart-2: 215 40% 50%;
+    --chart-3: 215 30% 60%;
+    --chart-4: 215 20% 70%;
+    --chart-5: 215 10% 80%;
+  }
+
+  .dark {
+    /* Dark Mode: Charcoal / Deep Navy background */
+    --background: 220 15% 10%;
+    --foreground: 220 10% 90%;
+    
+    --card: 220 15% 14%;
+    --card-foreground: 220 10% 90%;
+    
+    --popover: 220 15% 14%;
+    --popover-foreground: 220 10% 90%;
+    
+    /* Muted Blue Accent */
+    --primary: 215 50% 50%;
+    --primary-foreground: 0 0% 100%;
+    
+    --secondary: 220 15% 18%;
+    --secondary-foreground: 220 10% 90%;
+    
+    --muted: 220 15% 18%;
+    --muted-foreground: 215 10% 60%;
+    
+    --accent: 215 50% 50%;
+    --accent-foreground: 0 0% 100%;
+    
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 0 0% 100%;
+    
+    --border: 220 10% 20%;
+    --input: 220 10% 20%;
+    --ring: 215 50% 50%;
+    
+    --chart-1: 215 50% 50%;
+    --chart-2: 215 40% 60%;
+    --chart-3: 215 30% 70%;
+    --chart-4: 215 20% 80%;
+    --chart-5: 215 10% 90%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  
+  /* Typography Enhancements */
+  h1, h2, h3, h4, h5, h6 {
+    @apply tracking-tight font-semibold text-foreground;
+  }
+  
+  h1 {
+    @apply text-3xl md:text-4xl lg:text-5xl;
+  }
+  
+  p {
+    @apply leading-relaxed text-muted-foreground;
+  }
+  
+  .text-outline {
+    color: white;
+    text-shadow: -1px -1px 0 rgba(0, 0, 0, 0.6),
+      1px -1px 0 rgba(0, 0, 0, 0.6),
+      -1px 1px 0 rgba(0, 0, 0, 0.6),
+      1px 1px 0 rgba(0, 0, 0, 0.6);
+  }
+}
+
+/* Custom Scrollbar for "Professional" feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-muted-foreground/20 rounded-full hover:bg-muted-foreground/40 transition-colors;
+}

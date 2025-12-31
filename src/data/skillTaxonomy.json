@@ -1,0 +1,13 @@
+{
+  "hard_skills": [
+    "python", "java", "javascript", "typescript", "react", "node.js", "sql", "nosql", 
+    "aws", "azure", "docker", "kubernetes", "machine learning", "deep learning", 
+    "nlp", "computer vision", "data analysis", "statistics", "git", "ci/cd",
+    "html", "css", "redux", "graphql", "rest api", "flask", "django", "spring boot"
+  ],
+  "soft_skills": [
+    "communication", "leadership", "teamwork", "problem solving", "critical thinking",
+    "adaptability", "time management", "creativity", "emotional intelligence",
+    "conflict resolution", "negotiation", "mentoring", "presentation"
+  ]
+}

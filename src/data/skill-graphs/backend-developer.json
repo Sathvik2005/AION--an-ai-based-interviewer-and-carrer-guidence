@@ -1,0 +1,104 @@
+{
+  "role": "Backend Developer",
+  "version": "1.0.0",
+  "nodes": [
+    {
+      "id": "internet-basics",
+      "label": "Internet Basics",
+      "category": "core",
+      "description": "How the web works, HTTP/HTTPS, DNS, Hosting",
+      "dependencies": []
+    },
+    {
+      "id": "basic-frontend",
+      "label": "Basic Frontend",
+      "category": "supporting",
+      "description": "HTML, CSS, Basic JavaScript",
+      "dependencies": ["internet-basics"]
+    },
+    {
+      "id": "os-general",
+      "label": "OS & General Knowledge",
+      "category": "core",
+      "description": "Terminal usage, Process management, Threads vs Processes",
+      "dependencies": ["internet-basics"]
+    },
+    {
+      "id": "programming-language",
+      "label": "Programming Language",
+      "category": "core",
+      "description": "Proficiency in one language (Node.js, Python, Java, Go)",
+      "dependencies": ["os-general"]
+    },
+    {
+      "id": "version-control",
+      "label": "Version Control",
+      "category": "core",
+      "description": "Git, GitHub/GitLab, Branching strategies",
+      "dependencies": ["programming-language"]
+    },
+    {
+      "id": "relational-databases",
+      "label": "Relational Databases",
+      "category": "core",
+      "description": "PostgreSQL, MySQL, SQL queries, Normalization",
+      "dependencies": ["programming-language"]
+    },
+    {
+      "id": "nosql-databases",
+      "label": "NoSQL Databases",
+      "category": "optional",
+      "description": "MongoDB, Redis, Cassandra",
+      "dependencies": ["relational-databases"]
+    },
+    {
+      "id": "apis",
+      "label": "APIs",
+      "category": "core",
+      "description": "REST, JSON, Authentication (JWT, OAuth)",
+      "dependencies": ["programming-language", "internet-basics"]
+    },
+    {
+      "id": "caching",
+      "label": "Caching",
+      "category": "supporting",
+      "description": "Client-side, Server-side, Redis",
+      "dependencies": ["apis", "nosql-databases"]
+    },
+    {
+      "id": "web-security",
+      "label": "Web Security",
+      "category": "core",
+      "description": "Hashing, HTTPS, CORS, OWASP Top 10",
+      "dependencies": ["apis"]
+    },
+    {
+      "id": "testing",
+      "label": "Testing",
+      "category": "core",
+      "description": "Unit testing, Integration testing, TDD",
+      "dependencies": ["apis"]
+    },
+    {
+      "id": "ci-cd",
+      "label": "CI/CD",
+      "category": "supporting",
+      "description": "GitHub Actions, Jenkins, Deployment pipelines",
+      "dependencies": ["testing", "version-control"]
+    },
+    {
+      "id": "containerization",
+      "label": "Containerization",
+      "category": "supporting",
+      "description": "Docker, Kubernetes basics",
+      "dependencies": ["ci-cd"]
+    },
+    {
+      "id": "system-design",
+      "label": "System Design",
+      "category": "advanced",
+      "description": "Scalability, Load Balancing, Microservices",
+      "dependencies": ["containerization", "caching", "web-security"]
+    }
+  ]
+}
